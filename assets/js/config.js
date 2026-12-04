@@ -5,8 +5,8 @@
 window.WEDDING = {
   groom: { short: "Chu Vinh", full: "Chu Văn Vinh", initial: "V" },
   bride: { short: "Vũ Lan", full: "Vũ Thị Lan", initial: "L" },
-  mainDate: "2026-11-29T09:00:00+07:00", // mốc đếm ngược
-  mainDateText: "29.11.2026",
+  mainDate: "2026-12-06T09:00:00+07:00", // mốc đếm ngược
+  mainDateText: "06.12.2026",
 
   families: {
     trai: {
@@ -30,30 +30,30 @@ window.WEDDING = {
     {
       title: "Tiệc Cưới",
       family: "gai",
-      start: "2026-11-28T15:00:00+07:00",
-      end: "2026-11-28T19:00:00+07:00",
-      lunar: "Tức ngày 20 tháng 10 năm Bính Ngọ",
+      start: "2026-12-05T15:00:00+07:00",
+      end: "2026-12-05T19:00:00+07:00",
+      lunar: "Tức ngày 27 tháng 10 năm Bính Ngọ",
     },
     {
       title: "Tiệc Cưới",
       family: "trai",
-      start: "2026-11-28T15:00:00+07:00",
-      end: "2026-11-28T19:00:00+07:00",
-      lunar: "Tức ngày 20 tháng 10 năm Bính Ngọ",
+      start: "2026-12-05T15:00:00+07:00",
+      end: "2026-12-05T19:00:00+07:00",
+      lunar: "Tức ngày 27 tháng 10 năm Bính Ngọ",
     },
     {
       title: "Lễ Vu Quy",
       family: "gai",
-      start: "2026-11-29T09:00:00+07:00",
-      end: "2026-11-29T11:00:00+07:00",
-      lunar: "Tức ngày 21 tháng 10 năm Bính Ngọ",
+      start: "2026-12-06T09:00:00+07:00",
+      end: "2026-12-06T11:00:00+07:00",
+      lunar: "Tức ngày 28 tháng 10 năm Bính Ngọ",
     },
     {
       title: "Lễ Thành Hôn",
       family: "trai",
-      start: "2026-11-29T09:00:00+07:00",
-      end: "2026-11-29T11:00:00+07:00",
-      lunar: "Tức ngày 21 tháng 10 năm Bính Ngọ",
+      start: "2026-12-06T09:00:00+07:00",
+      end: "2026-12-06T11:00:00+07:00",
+      lunar: "Tức ngày 28 tháng 10 năm Bính Ngọ",
     },
   ],
 
